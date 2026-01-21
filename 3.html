@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>wk Q3</title>
+
+    <script>
+        function Password() {
+            var pwd = document.getElementById("pwd");
+
+            if (pwd.type === "password") {
+                pwd.type = "text";
+            } else {
+                pwd.type = "password";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <h3>Password Visibility </h3>
+
+    <label>Password:</label>
+    <input type="password" id="pwd" >
+    <br><br>
+
+    <input type="checkbox" onclick="Password()">
+    <label>Show Password</label>
+    <br><br>
+     <button onclick="location.href='index.html'">Back</button>
+</body>
+</html>
